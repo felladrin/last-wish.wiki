@@ -1,0 +1,26 @@
+# Last Wish Wiki
+
+## Our TODO List
+
+### In-Game
+
+- Add earrings and necklaces to loots.
+- Add Talking Persons in towns.
+- Allow fill your pitcher from all water barrels from in world. And also other water sources.
+- Make vendors greet their customers.
+- Remove veteran rewards items. Skillcap bonus are still given, but the items are reserved for events.
+- Change to allow boats to be placed in Ilshenar.
+- Allow players drag corpses to help others.
+- Add Health status under name.
+- Make creatures follow the owner smoothly.
+- Add total resist on armors.
+- Change to Houses won't decay anymore.
+- Change to don't auto-close doors anymore.
+- Change to make pets respect occupied tiles, so thet don't stay all on the same tile.
+
+### Website
+
+- Create a new website
+- Display quick start instructions
+- Display characters online
+- Display changelog
