@@ -17,6 +17,10 @@
 - Change to Houses won't decay anymore.
 - Change to don't auto-close doors anymore.
 - Change to make pets respect occupied tiles, so thet don't stay all on the same tile.
+- Make so when player types sends just a dot (.) on message, it shows over his head: *<Name> is typing...*
+- Create a Staff command [GoTo based on the [PM gump.
+- Change to don't apply speedcheck only on running gargoyles.
+- Change to make npcs move smoothly instead of one step per tick.
 
 ### Website
 
