@@ -4,6 +4,8 @@
 
 ### In-Game
 
+- Enable housing anywhere.
+- Enable directional damage bonus.
 - Add earrings and necklaces to loots.
 - Add Talking Persons in towns.
 - Allow fill your pitcher from all water barrels from in world. And also other water sources.
@@ -13,7 +15,7 @@
 - Allow players drag corpses to help others.
 - Make creatures follow the owner smoothly.
 - Add total resist on armors.
-- Change to Houses don't decay anymore.
+- Change Houses to don't decay anymore.
 - Change to don't auto-close doors anymore.
 - Change to make pets respect occupied tiles, so thet don't stay all on the same tile.
 - Make so when player types sends just a dot (.) on message, it shows over his head: * JohnDoe is typing... *
