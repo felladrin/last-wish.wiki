@@ -4,8 +4,6 @@
 
 ### In-Game
 
-- Enable housing anywhere.
-- Enable directional damage bonus.
 - Add earrings and necklaces to loots.
 - Add Talking Persons in towns.
 - Allow fill your pitcher from all water barrels from in world. And also other water sources.
