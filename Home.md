@@ -4,6 +4,8 @@
 
 ### In-Game
 
+- Change skill limit to 120 instead of 100.
+- Change skill cap to 800.
 - Add earrings and necklaces to loots.
 - Add Talking Persons in towns.
 - Allow fill your pitcher from all water barrels from in world. And also other water sources.
