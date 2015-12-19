@@ -4,8 +4,6 @@
 
 ### In-Game
 
-- Change skill limit to 120 instead of 100.
-- Change skill cap to 800.
 - Add earrings and necklaces to loots.
 - Add Talking Persons in towns.
 - Allow fill your pitcher from all water barrels from in world. And also other water sources.
@@ -14,7 +12,6 @@
 - Change to allow boats to be placed in Ilshenar.
 - Allow players drag corpses to help others.
 - Make creatures follow the owner smoothly.
-- Add total resist on armors.
 - Change Houses to don't decay anymore.
 - Change to don't auto-close doors anymore.
 - Change to make pets respect occupied tiles, so thet don't stay all on the same tile.
